@@ -14,9 +14,9 @@ ORIG = {
     "llc": "orig/e89eba2a-image.jpg",
 }
 
-CLOSE_EN = "Free 30-minute assessment — tap Call to book."
-CLOSE_ES = "Evaluación gratuita de 30 minutos — toque Llamar para agendar."
-SIGN = "Remco Online LLC · 315 W Grand St, Suite 7Q, Elizabeth, NJ"
+CLOSE_EN = "Start your free 30-minute assessment at remcoonline.com — tap Learn more."
+CLOSE_ES = "Empiece su evaluación gratuita de 30 minutos en remcoonline.com — toque Más información."
+SIGN = "Remco Online LLC · www.remcoonline.com"
 
 POSTS = [
     dict(kind="orig", src="experts",

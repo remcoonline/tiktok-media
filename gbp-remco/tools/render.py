@@ -116,8 +116,10 @@ def render_new(p, out):
 
     # CTA bar
     d.rounded_rectangle([40, H - 100, W - 40, H - 28], 36, fill=WHITE)
-    d.rounded_rectangle([50, H - 92, 330, H - 36], 28, fill=ROYAL)
-    d.text((78, H - 82), "CONTACT US  >", font=mont(28, 800), fill=WHITE)
+    fw = mont(28, 800)
+    web = "REMCOONLINE.COM  >"
+    d.rounded_rectangle([50, H - 92, 50 + fw.getlength(web) + 56, H - 36], 28, fill=ROYAL)
+    d.text((78, H - 82), web, font=fw, fill=WHITE)
     fp = mont(46, 800)
     ph = "(908) 514-8208"
     d.text((W - 80 - fp.getlength(ph), H - 92), ph, font=fp, fill=NAVY)
